@@ -3,7 +3,7 @@ variable "namespace" {
   type        = string
   default     = "kube-system"
 }
-variable "version" {
+variable "chart_version" {
   description = "The version of the Grafana Helm chart to deploy"
   type        = string
   default     = "82.14.1"
